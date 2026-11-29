@@ -1,4 +1,4 @@
-package mywork;
+package homeworks;
 
 public class Homework1 {
     public static void main(String[] args) {
