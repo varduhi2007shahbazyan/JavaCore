@@ -1,4 +1,4 @@
-package homeworks;
+package mywork;
 
 public class Homework2 {
 
