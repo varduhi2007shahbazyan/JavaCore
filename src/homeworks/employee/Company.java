@@ -3,13 +3,11 @@ package homeworks.employee;
 import java.util.Objects;
 
 public class Company {
+
     private String companyId;
     private String name;
     private String industry;
     private String country;
-
-    public Company() {
-    }
 
     public Company(String companyId, String name, String industry, String country) {
         this.companyId = companyId;
@@ -61,11 +59,20 @@ public class Company {
     }
 
     @Override
-    public boolean equals(Object o) {
-        if (this == o) return true;
-        if (!(o instanceof Company)) return false;
-        Company company = (Company) o;
-        return Objects.equals(companyId, company.companyId);
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+
+        if (!(obj instanceof Company)) {
+            return false;
+        }
+
+        Company company = (Company) obj;
+
+        return companyId != null
+                ? companyId.equals(company.companyId)
+                : company.companyId == null;
     }
 
     @Override
